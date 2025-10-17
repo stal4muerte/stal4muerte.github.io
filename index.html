@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zona Segura 🔒 — Aprende Ciberseguridad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1724;
+      --muted:#9aa4b2;
+      --accent:#6ee7b7;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;font-family:Inter,sans-serif;background:var(--bg);color:#e6eef6;line-height:1.5;}
+    a{text-decoration:none;color:inherit;}
+    nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:rgba(11,16,32,0.8);backdrop-filter:blur(8px);z-index:100;}
+    .logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:8px;}
+    .nav-links{display:flex;gap:18px;}
+    .nav-links a{color:var(--muted);}
+    .cta{padding:6px 12px;border-radius:8px;background:linear-gradient(90deg,var(--accent),#7c3aed);font-weight:700;color:#041018;}
+    section{max-width:1000px;margin:100px auto 40px;padding:0 16px;}
+    h1,h2,h3{margin:0 0 12px;}
+    .card{background:var(--card);padding:16px;border-radius:12px;margin-bottom:16px;}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+    .project{height:150px;border-radius:12px;background-size:cover;background-position:center;display:flex;align-items:flex-end;color:white;padding:8px;font-weight:700;text-shadow:0 2px 5px rgba(0,0,0,0.6);}
+    .blog-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
+    .post img{width:100%;height:120px;object-fit:cover;border-radius:8px;}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    input,textarea{width:100%;padding:10px;border-radius:8px;background:transparent;border:1px solid rgba(255,255,255,0.1);color:#fff;margin-bottom:8px;}
+    button{cursor:pointer;border:none;}
+    footer{text-align:center;color:var(--muted);margin:40px 0;}
+    .reveal{opacity:0;transform:translateY(20px);transition:all 0.7s ease;}
+    .reveal.visible{opacity:1;transform:translateY(0);}
+    @media(max-width:600px){.contact{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">🔒 Zona Segura</div>
+  <div class="nav-links">
+    <a href="#inicio">Inicio</a>
+    <a href="#quees">Qué es</a>
+    <a href="#amenazas">Amenazas</a>
+    <a href="#tips">Tips</a>
+    <a href="#contacto">Contacto</a>
+    <a class="cta" href="#contacto">Aprende más</a>
+  </div>
+</nav>
+
+<section id="inicio" class="reveal">
+  <h1>Bienvenido a Zona Segura 🔒</h1>
+  <p>Bienvenido a <strong>Zona Segura 🔒</strong>, tu espacio para aprender sobre ciberseguridad de manera sencilla y divertida. Aquí descubrirás cómo proteger tus datos personales, reconocer amenazas en Internet y aplicar buenas prácticas que te mantendrán seguro mientras navegas o usas tus dispositivos.</p>
+</section>
+
+<section id="quees" class="reveal">
+  <h2>¿Qué es la ciberseguridad?</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Protección digital</h3>
+      <p>La ciberseguridad busca proteger información, sistemas y redes frente a accesos no autorizados, ataques o errores humanos. Incluye medidas como autenticación, cifrado de datos, firewalls y antivirus.</p>
+    </div>
+    <div class="card">
+      <h3>Importancia diaria</h3>
+      <p>Es esencial para usuarios y empresas, ya que un fallo puede generar pérdidas económicas, robo de información o problemas de privacidad. También protege nuestra vida digital cotidiana.</p>
+    </div>
+    <div class="card">
+      <h3>En ingeniería</h3>
+      <p>En Ingeniería en Sistemas, aprender ciberseguridad es vital para desarrollar software seguro, sistemas confiables y redes protegidas, evitando vulnerabilidades que los atacantes puedan explotar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="amenazas" class="reveal">
+  <h2>Amenazas comunes</h2>
+  <div class="projects">
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1581092580496-63b1e5d1b0b3?q=80&w=400');">Phishing</div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1591696205602-8d66d0d6c1a8?q=80&w=400');">Ransomware</div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1553882803-4d1c1a2b3e4f?q=80&w=400');">Malware</div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1600185363139-8d5b6c2f1a2b?q=80&w=400');">Spyware</div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1564869734910-b04bb7a4c6b7?q=80&w=400');">Troyanos</div>
+    <div class="project" style="background-image:url('https://images.unsplash.com/photo-1605902711622-cfb43c44373b?q=80&w=400');">Botnets / DDoS</div>
+  </div>
+  <p>Tip rápido: Mantén tu sistema y aplicaciones actualizadas para prevenir la mayoría de estas amenazas.</p>
+</section>
+
+<section id="tips" class="reveal">
+  <h2>Consejos de seguridad</h2>
+  <div class="blog-list">
+    <div class="post card">
+      <img src="https://images.unsplash.com/photo-1564869734910-b04bb7a4c6b7?q=80&w=400" alt="Tip1">
+      <h3>Contraseñas fuertes</h3>
+      <p>Usa combinaciones de letras, números y símbolos. Evita fechas o palabras comunes y activa la verificación en dos pasos.</p>
+    </div>
+    <div class="post card">
+      <img src="https://images.unsplash.com/photo-1600185363139-8d5b6c2f1a2b?q=80&w=400" alt="Tip2">
+      <h3>Protege tu conexión</h3>
+      <p>Usa VPN en redes públicas, mantén el software actualizado y realiza copias de seguridad periódicas.</p>
+    </div>
+    <div class="post card">
+      <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44373b?q=80&w=400" alt="Tip3">
+      <h3>Evita correos sospechosos</h3>
+      <p>No abras enlaces o archivos de remitentes desconocidos. Revisa URLs y verifica la autenticidad antes de interactuar.</p>
+    </div>
+    <div class="post card">
+      <img src="https://images.unsplash.com/photo-1581092580496-63b1e5d1b0b3?q=80&w=400" alt="Tip4">
+      <h3>Herramientas gratuitas</h3>
+      <p>Usa antivirus y herramientas confiables: Avast Free Antivirus, Malwarebytes, ProtonVPN y HaveIBeenPwned para revisar tus cuentas.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="reveal">
+  <h2>Contacto</h2>
+  <div class="contact">
+    <form onsubmit="handleForm(event)" class="card">
+      <input type="text" id="name" placeholder="Tu nombre" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <textarea id="message" placeholder="Escribe tu mensaje" required></textarea>
+      <button type="submit" class="cta">Enviar</button>
+    </form>
+    <div class="card">
+      <h3>Información</h3>
+      <p>Email: contacto@zonasegura.example<br>Tel: +52 834 000 0000<br>Ubicación: Ciudad Mante, Tamaulipas</p>
+      <p>Horario: Lun - Vie 9:00 - 18:00</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Zona Segura 🔒. Todos los derechos reservados.</p>
+  <p>Hecho por un estudiante de Ingeniería en Sistemas Computacionales — UAM-MANTE</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('visible');}
+    });
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+  // Form submit
+  function handleForm(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    alert(`Gracias, ${name}! Tu mensaje fue enviado (simulado).`);
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
